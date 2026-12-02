@@ -1,0 +1,4 @@
+lib/demo-data.js
+*.xlsx
+*.xls
+*.csv
