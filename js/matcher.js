@@ -30,7 +30,7 @@ function triggerMatchingProcess() {
       const apptItem = normalizeString(row['預約項目'] || row['項目'] || row['預約服務']);
       const apptType = normalizeApptType(normalizeString(row['預約類型'] || row['類型'] || row['門診類型']));
       
-      // 清理預約狀態 (處理可能的換行符，例如 "已取消\n黃品瑄")
+      // 清理預約狀態 (處理可能的換行符，例如 "已取消\n小玉")
       const rawStatus = normalizeString(row['預約狀態'] || row['狀態']);
       const statusParts = rawStatus.split('\n').map(s => s.trim()).filter(Boolean);
       const cleanStatus = statusParts[0] || '離店';
