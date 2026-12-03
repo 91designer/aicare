@@ -463,7 +463,7 @@ function getApptStatusClass(status) {
 }
 
 // 去除員工頭銜字串前綴 (如 "運動管理師", "店經理", "物理治療師:") 並去除重複
-// 治療師只保留人名，去除職稱頭銜 (例如「物理治療師小高」處理為「小高」)
+// 治療師只保留人名，去除職稱頭銜 (例如「物理治療師周柏廷」處理為「周柏廷」)
 function cleanStaffDisplay(staffStr) {
   if (!staffStr || staffStr === '--') return '--';
   const parts = String(staffStr).split(/[,;/]/).map(s => s.trim()).filter(Boolean);
