@@ -90,7 +90,7 @@ function normalizeApptType(rawType) {
 }
 
 // 去除員工頭銜字串前綴 (如 "運動管理師", "店經理", "物理治療師:") 並去除重複人名
-// 治療師只保留人名，去除職稱頭銜 (例如「物理治療師高于鈞」處理為「高于鈞」)
+// 治療師只保留人名，去除職稱頭銜 (例如「物理治療師周柏廷」處理為「周柏廷」)
 function cleanStaffDisplay(staffStr) {
   if (!staffStr || staffStr === '--') return '--';
   const parts = String(staffStr).split(/[,;/]/).map(s => s.trim()).filter(Boolean);
